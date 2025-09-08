@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galerry</title>
+    <style>
+      body {
+        min-height: 100vh; 
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #f3f4f6; 
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 16px; 
+        padding: 16px;
+        width: 90%;
+        max-width: 1200px;
+        grid-auto-rows: 250px; 
+      }
+
+      .gallery img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; 
+        border-radius: 12px; 
+        display: block;
+      }
+
+      /* posisi item sesuai dengan col-span dan row-span */
+      .img-1 {
+        grid-column: span 1;
+        grid-row: span 2;
+      }
+      .img-2 {
+        grid-column: span 1;
+        grid-row: span 1;
+      }
+      .img-3 {
+        grid-column: span 1;
+        grid-row: span 2;
+      }
+      .img-4 {
+        grid-column: 2 / span 1; 
+        grid-row: 2 / span 2;    
+      }
+      .img-5 {
+        grid-column: 1 / span 1; 
+        grid-row: 3 / span 1;   
+      }
+      .img-6 {
+        grid-column: 3 / span 1; 
+        grid-row: 3 / span 1;    
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Gallery Grid -->
+    <div class="gallery">
+      <img src="./image/jackie-chan.jpeg" alt="" class="img-1" />
+      <img src="./image/desain-rumah-sederhana-tapi-indah-Instagram-@ngulikrumah.jpg" alt="" class="img-2" />
+      <img src="./image/istockphoto-1317323736-612x612.jpg" alt="" class="img-3" />
+      <img src="./image/Trinity-Tower.jpg" alt="" class="img-4" />
+      <img src="./image/ovt-egsa-jejak-gunung-1-540x311.jpg" alt="" class="img-5" />
+      <img src="./image/Makanan-Khas-Tradisional.jpg" alt="" class="img-6" />
+    </div>
+  </body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Pendidikan</title>
+    <style>
+      body {
+        min-height: 100vh; 
+        background-color: #f3f4f6; 
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 32px; 
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      h2 {
+        font-size: 1.5rem; 
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 32px; 
+      }
+
+      .table-container {
+        width: 100%;
+        max-width: 1200px; 
+        overflow-x: auto; 
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse; 
+        border: 1px solid #9ca3af; 
+        background-color: white;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      thead {
+        background-color: #e5e7eb; 
+      }
+
+      th, td {
+        border: 1px solid #9ca3af; 
+        padding: 8px 16px; 
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        font-weight: bold;
+      }
+
+      td.font-semibold {
+        font-weight: 600;
+      }
+
+      td.italic {
+        font-style: italic;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f9fafb; 
+      }
+
+      ul {
+        list-style-type: disc; 
+        padding-left: 24px; 
+      }
+
+      ul li {
+        margin-bottom: 4px; 
+      }
+    </style>
+  </head>
+  <body>
+    
+    <!-- Judul -->
+    <h2>Riwayat Pendidikan</h2>
+
+    <!-- Table Container -->
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Institusi</th>
+            <th>Periode</th>
+            <th>Program/Jurusan</th>
+            <th>Keterangan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Row 1 -->
+          <tr>
+            <td class="font-semibold">Sekolah Tinggi Teknologi Nurul Fikri</td>
+            <td>Sept 2023 - Present</td>
+            <td class="italic">Program Studi Teknik Informatika</td>
+            <td>
+              <ul>
+                <li>Mempelajari bahasa pemrograman seperti PHP, Java, Python, dan JavaScript</li>
+                <li>Mengembangkan proyek berbasis web menggunakan Laravel dan React.js</li>
+                <li>Mengimplementasikan sistem database dengan MySQL dan PostgreSQL</li>
+                <li>Menerapkan metodologi Agile dan Scrum</li>
+                <li>Mengerjakan proyek akhir aplikasi manajemen data berbasis web</li>
+              </ul>
+            </td>
+          </tr>
+          <!-- Row 2 -->
+          <tr>
+            <td class="font-semibold">SMK Al-Jazari Cikarang</td>
+            <td>Sept 2020 - May 2023</td>
+            <td class="italic">Teknik Komputer dan Jaringan</td>
+            <td>
+              <ul>
+                <li>Menguasai konsep jaringan komputer dan implementasi topologi jaringan</li>
+                <li>Mengonfigurasi perangkat jaringan menggunakan Cisco Packet Tracer</li>
+                <li>Memahami protokol TCP/IP dan routing</li>
+                <li>Melakukan instalasi dan konfigurasi sistem operasi jaringan</li>
+                <li>Melakukan troubleshooting perangkat keras dan perangkat lunak komputer</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
