@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Program WEB</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+    <!-- Judul -->
+    <h2 class="text-center text-2xl font-bold mt-16">Jadwal Mata Kuliah</h2>
+
+    <!-- Table Container -->
+    <div class="overflow-x-auto mt-6 px-4">
+        <table class="w-full border border-gray-400 text-sm md:text-base">
+            <thead>
+                <tr class="bg-gray-200">
+                    <th class="border border-gray-400 px-4 py-2">HARI</th>
+                    <th class="border border-gray-400 px-4 py-2">JAM</th>
+                    <th class="border border-gray-400 px-4 py-2">MATA KULIAH</th>
+                    <th class="border border-gray-400 px-4 py-2">DOSEN</th>
+                    <th class="border border-gray-400 px-4 py-2">RUANG</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2" class="border border-gray-400 px-4 py-2 text-center">SENIN</td>
+                    <td class="border border-gray-400 px-4 py-2">08:00 - 10:00</td>
+                    <td class="border border-gray-400 px-4 py-2">Matematika</td>
+                    <td class="border border-gray-400 px-4 py-2">Dr. Andi</td>
+                    <td class="border border-gray-400 px-4 py-2">Ruang Teori</td>
+                </tr>
+                <tr>
+                    <td class="border border-gray-400 px-4 py-2">10:00 - 12:00</td>
+                    <td class="border border-gray-400 px-4 py-2">Aplikasi Perkantoran</td>
+                    <td class="border border-gray-400 px-4 py-2">Drs. MGS Hendri, M.M</td>
+                    <td rowspan="5" class="border border-gray-400 px-4 py-2 text-center">Ruang 1</td>
+                </tr>
+                <tr>
+                    <td rowspan="2" class="border border-gray-400 px-4 py-2 text-center">SELASA</td>
+                    <td class="border border-gray-400 px-4 py-2">08:00 - 10:00</td>
+                    <td class="border border-gray-400 px-4 py-2">Linux Fundamental</td>
+                    <td class="border border-gray-400 px-4 py-2">Henry Saptono, S.Si, M.Kom</td>
+                </tr>
+                <tr>
+                    <td class="border border-gray-400 px-4 py-2">10:00 - 12:00</td>
+                    <td class="border border-gray-400 px-4 py-2">HTML, CSS & Javascript</td>
+                    <td rowspan="3" class="border border-gray-400 px-4 py-2 text-center">Sirojul Munir, S.Si, M.Kom</td>
+                </tr>
+                <tr>
+                    <td rowspan="2" class="border border-gray-400 px-4 py-2 text-center">RABU</td>
+                    <td class="border border-gray-400 px-4 py-2">08:00 - 10:00</td>
+                    <td class="border border-gray-400 px-4 py-2">Basis Data</td>
+                </tr>
+                <tr>
+                    <td class="border border-gray-400 px-4 py-2">10:00 - 12:00</td>
+                    <td class="border border-gray-400 px-4 py-2">Algoritma dan Pemrograman</td>
+                </tr>
+                <tr>
+                    <td rowspan="2" class="border border-gray-400 px-4 py-2 text-center">KAMIS</td>
+                    <td class="border border-gray-400 px-4 py-2">08:00 - 10:00</td>
+                    <td class="border border-gray-400 px-4 py-2">Kewirausahaan & Pengembangan Diri</td>
+                    <td class="border border-gray-400 px-4 py-2">Khoirul Umam, S.Pd</td>
+                    <td rowspan="2" class="border border-gray-400 px-4 py-2 text-center">Ruang Teori</td>
+                </tr>
+                <tr>
+                    <td class="border border-gray-400 px-4 py-2">10:00 - 12:00</td>
+                    <td class="border border-gray-400 px-4 py-2">Bahasa Inggris</td>
+                    <td class="border border-gray-400 px-4 py-2">Drs. Mahfudz</td>
+                </tr>
+                <tr>
+                    <td colspan="5" class="border border-gray-400 px-4 py-3 font-bold text-center bg-gray-200">JADWAL DAPAT BERUBAH
+                        SEWAKTU
+                        WAKTU</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>
